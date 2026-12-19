@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f3f1">
+<title>美感日記｜找出你的專屬風格</title>
+<meta name="description" content="透過八道生活美感問題，探索你的專屬風格。">
+<style>
+:root{--paper:#f7f3f1;--ink:#272227;--muted:#756a70;--line:#e0d8d6;--accent:#933c58;--rose:#f0dce3;--white:#fff;--radius:22px;--shadow:0 20px 55px #3c20280b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei",sans-serif;min-height:100dvh}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #a74465;outline-offset:4px}button[disabled]{opacity:.45;cursor:not-allowed}header{max-width:1000px;margin:auto;padding:25px 26px 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font:italic 25px Georgia,"Songti TC","Noto Serif TC",serif;letter-spacing:-1.1px}.tag{color:var(--muted);font-size:13px;letter-spacing:.05em}.shell{max-width:1000px;margin:auto;padding:32px 26px 48px}.screen{animation:appear .28s ease both}@keyframes appear{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
+.hero{display:grid;grid-template-columns:1fr .83fr;align-items:center;gap:42px;min-height:470px;background:#fff;padding:54px;border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow)}.kicker{text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-size:12px;font-weight:700;margin:0 0 16px}.hero h1,.result h1{font:normal clamp(42px,6.5vw,73px)/.98 Georgia,"Songti TC","Noto Serif TC",serif;letter-spacing:-.035em;margin:0 0 20px}.hero h1 em{font-weight:400;color:var(--accent)}.lead{color:var(--muted);max-width:39ch;margin:0 0 26px}.btn{border:0;border-radius:100px;background:var(--ink);color:white;padding:14px 27px;font-weight:650;min-height:50px;transition:transform .15s,background .15s}.btn:hover{background:var(--accent);transform:translateY(-1px)}.btn.secondary{background:transparent;color:var(--ink);border:1px solid var(--line)}.btn.secondary:hover{background:#f0e5e5}.info{display:flex;gap:15px;color:var(--muted);font-size:13px;margin:18px 0 0}.moodboard{position:relative;height:355px;border-radius:160px 160px 12px 12px;overflow:hidden;background:#ddccc3;isolation:isolate}.moodboard .block{position:absolute;overflow:hidden}.moodboard .a{inset:0 0 51% 0;background:linear-gradient(130deg,#b86375,#ecbbc2)}.moodboard .b{inset:49% 50% 0 0;background:linear-gradient(145deg,#ddd1bc,#f9e9d8)}.moodboard .c{inset:49% 0 0 50%;background:linear-gradient(132deg,#252327,#655368)}.petal{position:absolute;width:80%;height:70%;border-radius:100% 0 100% 0;transform:rotate(-35deg);background:#ffffff2b;top:6%;left:17%;border:1px solid #ffffff49}.petal:nth-child(2){transform:rotate(44deg);left:2%;top:23%;background:#a2476450}.petal:nth-child(3){transform:rotate(100deg);top:25%;left:20%;background:#822c5330}.block.b:before,.block.b:after{content:"";position:absolute;inset:18% 22%;border:1px solid #6e5741;border-radius:60% 40% 63% 37%;transform:rotate(45deg)}.block.b:after{inset:27% 33%;transform:rotate(-35deg)}.block.c:before{content:"";position:absolute;width:110px;height:110px;border-radius:50%;top:20px;left:20px;background:#e7b3bf;box-shadow:28px 30px 0 #574454,45px -22px 0 #ffffff22}.mood-caption{position:absolute;bottom:10px;left:12px;color:#392c2e;font:italic 16px Georgia,"Songti TC","Noto Serif TC",serif;background:#ffece5d9;padding:8px 12px;border-radius:100px;z-index:4}
+.quiz{max-width:760px;margin:auto}.progressrow{display:flex;justify-content:space-between;color:var(--muted);font-size:14px;margin:0 0 9px}.progress{height:5px;background:#e6dfdc;border-radius:9px;overflow:hidden;margin-bottom:35px}.bar{height:100%;background:var(--accent);border-radius:9px;transition:width .25s}.eyebrow{font-size:12px;color:var(--accent);font-weight:bold;letter-spacing:.1em;text-transform:uppercase;margin:0 0 7px}.question{font:normal clamp(30px,5vw,48px)/1.12 Georgia,"Songti TC","Noto Serif TC",serif;letter-spacing:-.02em;margin:0 0 12px}.hint{color:var(--muted);margin:0 0 24px}.options{display:grid;grid-template-columns:1fr 1fr;gap:13px}.option{display:flex;align-items:center;text-align:left;gap:13px;min-height:92px;background:white;border:1px solid var(--line);border-radius:16px;padding:18px;color:var(--ink);position:relative;transition:border-color .15s,transform .15s,box-shadow .15s}.option:hover{border-color:#b48f9b;transform:translateY(-2px)}.option.selected{border:2px solid var(--accent);padding:17px;background:#fff8fa;box-shadow:0 0 0 2px #933c5810}.option strong{display:block;font-weight:650;font-size:16px}.option small{display:block;color:var(--muted);font-size:13px;margin-top:2px}.swatch{flex:0 0 44px;height:44px;border-radius:13px;background:var(--swatch,#ddd5d1);border:1px solid #0000000c}.check{margin-left:auto;border:1px solid #d7cdd0;border-radius:100%;width:21px;height:21px;flex:0 0 21px;display:grid;place-items:center;color:white;font-size:13px;line-height:1}.selected .check{background:var(--accent);border-color:var(--accent)}.photo-option{padding:0;display:block;overflow:hidden}.photo-option img{width:100%;height:clamp(180px,31vw,285px);object-fit:cover;object-position:50% 47%;display:block;background:#e6dfdf}.photo-option .label{padding:13px 15px;display:flex;align-items:center;gap:10px}.photo-option.selected{padding:0}.photo-option.selected img{outline:1px solid var(--accent);outline-offset:-1px}.nav{display:flex;justify-content:space-between;align-items:center;margin-top:25px;gap:12px}.foot{text-align:center;color:var(--muted);font-size:13px;margin:24px auto 0;max-width:60ch}.result{max-width:830px;margin:auto}.result-card{overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:26px;box-shadow:var(--shadow)}.result-top{display:grid;grid-template-columns:1fr .78fr;min-height:350px}.result-text{padding:38px}.result h1{font-size:clamp(39px,7vw,65px);color:var(--accent);margin-bottom:18px}.result-tag{font-size:14px;letter-spacing:.04em;color:var(--muted);margin:0 0 14px}.result-copy{margin:0 0 15px;color:#51444b}.result-photo{background:#dfd4d3;position:relative;min-height:290px}.result-photo img{width:100%;height:100%;display:block;object-fit:cover;position:absolute;inset:0}.result-details{padding:25px 38px 33px;border-top:1px solid var(--line)}.result-details h2{font:normal 23px Georgia,"Songti TC","Noto Serif TC",serif;margin:0 0 12px}.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{background:#f5edef;color:#684d58;border:1px solid #ebdce1;padding:6px 12px;border-radius:100px;font-size:14px}.result-summary{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;margin-top:20px}.summary-item{border-top:1px solid var(--line);padding-top:10px}.summary-item small{display:block;color:var(--muted);font-size:13px}.summary-item b{font-weight:600}.result-actions{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}.share-status{font-size:14px;color:var(--muted);min-height:22px;margin:10px 0}#shareText{width:100%;min-height:100px;border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit;background:white;color:var(--ink);margin-top:6px}footer{margin:0 auto 24px;color:var(--muted);text-align:center;font-size:13px;padding:0 25px}.none{display:none!important}
+@media(max-width:650px){header{padding:18px 18px 15px}.brand{font-size:22px}.tag{font-size:12px}.shell{padding:20px 15px 30px}.hero{display:flex;flex-direction:column;padding:29px 22px;gap:27px;align-items:stretch;min-height:auto}.hero h1{font-size:49px}.moodboard{height:210px;max-width:100%;width:100%;border-radius:140px 140px 12px 12px}.info{margin-top:12px}.progress{margin-bottom:26px}.options{gap:9px}.option{min-height:108px;padding:13px;align-items:flex-start;gap:8px;flex-wrap:wrap}.option.selected{padding:12px}.swatch{width:36px;height:36px;flex-basis:36px}.option .text{flex:1;min-width:70px}.option strong{font-size:15px}.option small{font-size:12px}.check{width:19px;height:19px;flex-basis:19px}.photo-option{padding:0!important;min-height:0;display:block}.photo-option img{height:clamp(175px,47vw,270px)}.photo-option .label{padding:11px;align-items:center}.nav{margin-top:22px}.result-top{display:flex;flex-direction:column-reverse}.result-photo{min-height:260px}.result-photo img{object-position:50% 45%}.result-text,.result-details{padding:25px 21px}.result-actions .btn{flex:1}.result h1{font-size:49px}.result-summary{gap:15px 10px}}@media(prefers-reduced-motion:reduce){*,*::after,*::before{animation:none!important;transition:none!important}}
+.photo-option .label .text{flex:1;min-width:0}.photo-option .label small{font-size:13px}.result-art{display:grid;place-items:center;min-height:300px;position:relative;overflow:hidden;background:linear-gradient(145deg,var(--accent),#f1d8dc)}.result-art:before,.result-art:after{content:"";position:absolute;width:78%;height:78%;border:1px solid #ffffffa0;border-radius:48% 52% 36% 64%;transform:rotate(38deg);background:#ffffff10}.result-art:after{transform:rotate(-38deg);height:62%;width:62%}.result-art-inner{z-index:1;color:white;text-align:center;padding:18px;text-shadow:0 1px 10px #432a4055}.result-art-inner span{display:block;font:italic 49px/1.2 Georgia,serif;letter-spacing:-.04em}.result-art-inner small{color:#fff;font-size:14px;letter-spacing:.1em}@media(max-width:650px){.hero h1{line-height:1.14}.result-art{min-height:190px}.result-art-inner span{font-size:40px}.photo-option .label small{display:none}.photo-option .label{gap:5px}} 
+.deep-dive{border-top:1px solid var(--line);padding:29px 38px 36px}.deep-dive h2{font:normal 26px Georgia,"Songti TC","Noto Serif TC",serif;letter-spacing:-.025em;margin:0 0 20px}.deep-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}.trait{padding:18px 0 19px;border-top:1px solid var(--line)}.trait h3,.your-reflection h3{font-size:17px;color:var(--accent);margin:0 0 8px;font-weight:650}.trait p,.your-reflection p{margin:0;color:#51444b;font-size:16px;line-height:1.85}.your-reflection{margin-top:15px;background:#faf4f5;border:1px solid #ecdee2;border-radius:16px;padding:20px 22px}@media(max-width:650px){.deep-dive{padding:25px 21px}.deep-grid{grid-template-columns:1fr}.deep-dive h2{font-size:24px}.trait{padding:17px 0}.your-reflection{padding:18px 16px}}
+</style>
+</head>
+<body>
+<header><div class="brand">美感日記</div><div class="tag">探索你的獨特風格</div></header>
+<main class="shell" id="app"></main>
+<footer>本測驗僅供娛樂及自我探索，並非正式心理評估。</footer>
+<script>
+const questions=[
+{category:"色彩與風格",title:"哪一組配色最吸引你？",hint:"跟隨直覺，選第一眼最喜歡的一組。",options:[
+{t:"濃郁經典",s:"酒紅、黑色、暖中性色",c:"linear-gradient(135deg,#762e3f 0 38%,#28232b 38% 68%,#baa18d 68%)"},
+{t:"鮮明活潑",s:"莓果粉、紅色、亮色點綴",c:"linear-gradient(135deg,#c23b72 0 40%,#f39ab7 40% 69%,#542249 69%)"},
+{t:"時尚簡約",s:"桃紅、炭灰、銀色",c:"linear-gradient(135deg,#c52d7b 0 38%,#34323a 38% 70%,#bfc0c6 70%)"},
+{t:"柔和清新",s:"冰藍、象牙白、淡紫",c:"linear-gradient(135deg,#b1d3e9 0 38%,#fbf6ed 38% 70%,#c9bddc 70%)"}]},
+{category:"生活中的小確幸",title:"理想的自由下午，你會怎樣度過？",hint:"想像今天沒有任何行程或責任。",options:[
+{t:"舒適的咖啡店",s:"喝杯喜歡的飲品，慢慢聊天",c:"#b68b71"},
+{t:"探索新地方",s:"發掘城市裡的小驚喜",c:"#be6d84"},
+{t:"逛街與拍照",s:"尋找漂亮的街景和店舖",c:"#88838f"},
+{t:"寧靜的小旅行",s:"公園、海邊，或享受獨處",c:"#99bbc5"}]},
+{category:"個人穿搭",title:"特別的晚上，你會選哪款穿搭？",hint:"不必考慮流行趨勢，選你最想穿的一套。",options:[
+{t:"經典優雅",s:"大方而耐看的造型",c:"#4c3039"},
+{t:"俏皮吸睛",s:"亮眼色彩與有趣細節",c:"#e76e9f"},
+{t:"現代簡約",s:"俐落線條與精緻質感",c:"#505363"},
+{t:"溫柔浪漫",s:"柔和色彩與輕盈細節",c:"#d9ccd9"}]},
+{category:"理想空間",title:"哪個房間最接近你的夢想空間？",hint:"選你最想長時間待在其中的環境。",options:[
+{t:"溫暖舒適",s:"暖光、木質和柔軟的布料",c:"#a75e52"},
+{t:"繽紛有個性",s:"藝術品、色彩與個人小物",c:"#db7a96"},
+{t:"整潔時尚",s:"精緻細節與俐落佈置",c:"#69636c"},
+{t:"清新寧靜",s:"柔和日光和淺色系設計",c:"#c2d4d9"}]},
+{category:"直覺美感",title:"如果另一半送花給你，你最希望收到以下哪一款花束？",hint:"想像這是一份禮物，選擇最令你心動的一款。",photos:true,options:[
+{t:"款式 A",s:"",img:"assets/rose-a.webp"},
+{t:"款式 B",s:"",img:"assets/rose-b.webp"},
+{t:"款式 C",s:"",img:"assets/rose-c.webp"},
+{t:"款式 D",s:"",img:"assets/rose-d.webp"}]},
+{category:"音樂與氛圍",title:"哪一種音樂最適合你的日常？",hint:"選擇你最常被吸引的音樂氛圍。",options:[
+{t:"抒情慢歌",s:"溫暖、感性，令人懷念",c:"#956053"},
+{t:"輕快流行曲",s:"活潑、愉快，充滿節奏感",c:"#dc7797"},
+{t:"現代 R&B",s:"時尚、慵懶而有個性",c:"#6b6479"},
+{t:"輕柔木結他或 Lo-fi",s:"夢幻、平靜而溫柔",c:"#a7bfd6"}]},
+{category:"相處的時光",title:"你最期待哪一種見面安排？",hint:"沒有標準答案，選令你最期待的行程。",options:[
+{t:"有意義的晚餐",s:"與重要的人專心聊天",c:"#9b454e"},
+{t:"即興小冒險",s:"充滿笑聲、新鮮體驗的一天",c:"#e28292"},
+{t:"精心安排的體驗",s:"有質感、值得記住的活動",c:"#7a6a80"},
+{t:"慢慢享受的晚上",s:"放鬆、舒適，有人陪伴",c:"#bbc9ce"}]},
+{category:"你的生活主題",title:"你希望生活中多一點甚麼？",hint:"選擇此刻最適合你的詞語。",options:[
+{t:"溫暖",s:"親密與深厚的連結",c:"#884c55"},
+{t:"快樂",s:"色彩與新鮮感",c:"#d66e99"},
+{t:"自信",s:"清晰自在地表達自己",c:"#5a5266"},
+{t:"平靜",s:"平衡與溫柔的日常",c:"#a5bdcd"}]}
+];
+questions[1].photos=true; questions[2].photos=true; questions[3].photos=true;
+for(const [q,row] of [[1,0],[2,1],[3,2]]) questions[q].options.forEach((o,i)=>{o.img="assets/lifestyle-"+row+"-"+i+".jpg";o.alt=o.t+"："+o.s;});
+questions[4].options.forEach((o,i)=>{o.alt=["紅玫瑰配黑色網紗包裝","粉紅玫瑰與小花配黑粉色包裝","桃紅玫瑰圓形花束配黑色包裝","冰藍及白色玫瑰配白色包裝"][i]});
+questions.splice(3,0,questions.splice(4,1)[0]);
+const flowerQuestion=3;
+const profiles=[
+{name:"經典浪漫型",tag:"典雅 · 溫暖 · 細膩",desc:"你偏愛耐看、有質感的事物，喜歡那些能讓平凡日子變得特別的小細節。比起追逐一時的流行，你更欣賞有意義、值得珍藏的體驗。相處時，你可能會重視真誠的交流與安心的陪伴。",color:"#8b3549",keywords:["經典美感","深邃色調","溫暖時光"]},
+{name:"活力甜心型",tag:"活潑 · 俏皮 · 有感染力",desc:"你容易被充滿活力的設計與新鮮體驗吸引。你的美感帶一點大膽、甜美與創意，不喜歡生活永遠一成不變。你可能很享受有趣的小驚喜，也欣賞能一起發掘新事物、分享快樂的人。",color:"#c13072",keywords:["鮮明色彩","俏皮細節","新鮮體驗"]},
+{name:"時尚魅力型",tag:"自信 · 精緻 · 有個性",desc:"你欣賞俐落的設計，也喜歡能令人眼前一亮的獨特細節。你的風格不一定需要很多裝飾，反而重視整體搭配、質感和自我表達。你可能很享受有心思的安排，以及留下深刻印象的時刻。",color:"#a72d75",keywords:["現代美感","鮮明個性","精緻細節"]},
+{name:"夢幻柔和型",tag:"溫柔 · 清新 · 細膩",desc:"你容易被清新、柔和而有氛圍感的事物吸引。你欣賞低調的細節，也喜歡可以慢下來、感受生活的時刻。你可能很重視相處時的舒適感、體貼與平靜，並在小小的美好中找到自己的節奏。",color:"#527d99",keywords:["柔和色調","清新氛圍","寧靜時光"]}
+];
+const detailedProfiles=[[["性格底色","你可能是一個外表隨和、內心卻很有原則的人。你不一定會把所有感受直接說出口，但會留意別人的言行和相處時的細節。對你而言，真正的吸引力來自恆久、真誠與熟悉的安全感。"],["人際關係","你傾向珍惜經過時間建立的關係。比起認識很多人，你可能更喜歡幾個能放心聊天、互相信任的朋友。當有人記得你隨口說過的小事時，你往往會特別感動。"],["感情中的你","你可能不需要每天都有盛大的驚喜，更在意對方是否言行一致、願意主動關心你。平淡日子裡的陪伴、認真聆聽和記得重要的日子，都是讓你感受到愛的方式。"],["你的優勢","細膩觀察、穩定可靠，以及懂得珍惜有意義的時刻，可能是你的長處。你擅長讓熟悉的人感到被重視，也容易在普通生活中創造值得記住的回憶。"],["你容易陷入的矛盾","有時你很希望別人主動理解你的感受，卻不想開口讓對方覺得有壓力。這可能讓你一邊很在乎，一邊假裝沒關係。適當表達需要，不代表你不夠獨立。"],["給你的生活建議","保留讓你安心的習慣，也試着偶爾接受一些沒有預先安排的小變化。當你想被陪伴或被關心時，可以直接用溫柔而清楚的方式說出自己的期待。"]],[["性格底色","你可能是一個對生活充滿好奇心、喜歡新鮮感的人。當周圍的人投入一件有趣的事，你也很容易被帶動。雖然你享受熱鬧和快樂，心裡也可能非常重視真誠及被理解的感覺。"],["人際關係","你喜歡自然、沒有太多拘束的相處方式。和朋友一起探索新地方、聊天、開玩笑，可以讓平凡的一天變得特別。你也容易透過分享好東西和有趣經歷來表達關心。"],["感情中的你","你可能希望關係既有甜蜜的默契，也有令人期待的小驚喜。對方願意陪你嘗試新事物、給予真誠回應，或者在普通日子裡主動製造一點歡樂，都很容易讓你感受到被愛。"],["你的優勢","你的感染力、創意和適應能力可能為身邊的人帶來愉快的氣氛。你往往能發現生活中有趣的一面，也願意主動把自己的快樂分享出去。"],["你容易陷入的矛盾","當生活缺少變化或回應時，你可能比較容易感到失落，但並不代表你不珍惜穩定的關係。有時候，真正需要的可能不是更多刺激，而是讓重要的人知道你希望得到怎樣的陪伴。"],["給你的生活建議","繼續珍惜你的好奇心，不必刻意壓抑自己的熱情。同時，讓自己有一些不需要追趕任何事情的時間；慢下來，也可以發現不一樣的快樂。"]],[["性格底色","你可能有明確的個人喜好，欣賞有質感、獨特而不過度繁複的事物。你在意自己的選擇是否真正適合自己，也享受以穿搭、生活細節或想法展現個性。"],["人際關係","你可能更容易欣賞有自己想法、尊重彼此界線的人。你不一定需要時刻獲得所有人的認同，但當親近的人真正理解你的價值觀，你會很珍惜那份默契。"],["感情中的你","你可能喜歡彼此欣賞、互相尊重的關係。除了浪漫和心思，你也看重對方是否尊重你的選擇、願意認真對待承諾，以及能否在親密之中保留各自的生活空間。"],["你的優勢","獨立思考、審美判斷和重視細節，可能是你很自然的優點。你擅長在眾多選擇中找到自己的方向，也容易把日常安排得既有效率又有個人特色。"],["你容易陷入的矛盾","當你對某件事有期待時，可能會不自覺地希望一切都很理想；不如預期時容易對自己或別人失望。允許不完美的時刻存在，也是一種很成熟的自信。"],["給你的生活建議","保留你對質感與個性的追求，同時給自己多一點彈性。偶爾放下完美的安排，去感受事情本身的樂趣；真正的美感，不一定來自每個細節都無懈可擊。"]],[["性格底色","你可能是一個善於感受氣氛、對細節敏銳的人。你不一定喜歡被推到人群中心，更享受可以自在做自己的空間。你容易在柔和、舒適的事物中找到安定感。"],["人際關係","你可能偏愛自然而深度的相處方式。和值得信任的人一起分享心事、安靜聊天，或者只是舒服地待在同一個地方，都能建立很真實的連結。"],["感情中的你","你可能很重視細心、體貼與情緒上的回應。比起誇張的言語，你更容易被對方記得你的喜好、耐心聆聽、照顧你的感受這些日常行動打動。"],["你的優勢","同理心、細膩的觀察力，以及營造舒適氛圍的能力，可能是你的長處。你容易察覺身邊人的小變化，也能欣賞別人往往忽略的細微美好。"],["你容易陷入的矛盾","當你十分在乎別人的感受時，可能偶爾忽略自己的需要，或者把不舒服留在心裡。照顧別人和照顧自己並不矛盾，偶爾拒絕不合適的事情也很重要。"],["給你的生活建議","為自己保留能放鬆和整理情緒的時間。當你有不同想法時，練習以舒服的方式說出來。溫柔不等於退讓，你也值得被同樣細心地對待。"]]];
+const labels=["經典","活潑","時尚","夢幻"];
+let current=0,answers=Array(questions.length).fill(null);
+const app=document.getElementById("app");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function moveTop(){window.scrollTo({top:0,behavior:"instant"});}
+function landing(){
+ app.innerHTML='<section class="hero screen"><div><p class="kicker">生活美感小測驗</p><h1>找出你的<br><em>專屬美感</em>。</h1><p class="lead">從八個生活中的小選擇，認識自己最喜歡的色彩、氛圍與生活風格，發現與眾不同的你。</p><button class="btn" id="start">開始探索</button><p class="info"><span>8 道問題</span><span>·</span><span>約 2 分鐘</span></p></div><div class="moodboard" aria-hidden="true"><div class="block a"><i class="petal"></i><i class="petal"></i><i class="petal"></i></div><div class="block b"></div><div class="block c"></div><span class="mood-caption">每個細節，都有故事。</span></div></section><p class="foot">沒有標準答案，選擇你真正喜歡的事物就好。你的答案只留在瀏覽器內，除非你主動分享結果。</p>';
+ document.getElementById("start").onclick=()=>{current=0;answers.fill(null);renderQuestion();};
+}
+function renderQuestion(){
+ let q=questions[current];const selected=answers[current];
+ app.innerHTML='<section class="quiz screen" aria-labelledby="qtitle"><div class="progressrow"><span>第 '+(current+1)+' 題，共 '+questions.length+' 題</span><span>'+Math.round((current+1)/questions.length*100)+'%</span></div><div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="8" aria-valuenow="'+(current+1)+'"><div class="bar" style="width:'+((current+1)/questions.length*100)+'%"></div></div><p class="eyebrow">'+esc(q.category)+'</p><h1 class="question" id="qtitle">'+esc(q.title)+'</h1><p class="hint">'+esc(q.hint)+'</p><div class="options" role="group" aria-label="答案選項">'+q.options.map((o,i)=>q.photos?'<button type="button" class="option photo-option '+(selected===i?'selected':'')+'" aria-pressed="'+(selected===i)+'" data-option="'+i+'"><img src="'+o.img+'" alt="'+esc(o.alt)+'"><div class="label"><span class="text"><strong>'+esc(o.t)+'</strong>'+(o.s?'<small>'+esc(o.s)+'</small>':'')+'</span><span class="check" aria-hidden="true">'+(selected===i?'✓':'')+'</span></div></button>':'<button type="button" class="option '+(selected===i?'selected':'')+'" aria-pressed="'+(selected===i)+'" data-option="'+i+'"><span class="swatch" style="--swatch:'+o.c+'" aria-hidden="true"></span><span class="text"><strong>'+esc(o.t)+'</strong><small>'+esc(o.s)+'</small></span><span class="check" aria-hidden="true">'+(selected===i?'✓':'')+'</span></button>').join('')+'</div><div class="nav"><button class="btn secondary" id="back">'+(current===0?'返回首頁':'上一題')+'</button><button class="btn" id="next" '+(selected===null?'disabled':'')+'>'+(current===questions.length-1?'查看我的結果':'下一題')+'</button></div></section>';
+ app.querySelectorAll("[data-option]").forEach(b=>b.onclick=()=>{
+   answers[current]=Number(b.dataset.option);
+   app.querySelectorAll("[data-option]").forEach(x=>{const chosen=Number(x.dataset.option)===answers[current];x.classList.toggle("selected",chosen);x.setAttribute("aria-pressed",String(chosen));x.querySelector(".check").textContent=chosen?"✓":"";});
+   document.getElementById("next").disabled=false;
+ });
+ document.getElementById("back").onclick=()=>{if(current===0){landing();moveTop();}else{current--;renderQuestion();}};
+ document.getElementById("next").onclick=()=>{if(answers[current]===null)return;if(current<questions.length-1){current++;renderQuestion();}else{renderResult();}};
+ moveTop();
+}
+function renderResult(){
+ const n=answers[flowerQuestion],p=profiles[n],counts=[0,0,0,0];answers.forEach((a,i)=>{if(i!==flowerQuestion)counts[a]++;});
+ const top=counts.indexOf(Math.max(...counts));
+ const brief='我的專屬美感：'+p.name+'\n'+p.tag+'\n我的風格氛圍：'+labels[top];
+ const deepDive='<section class="deep-dive"><h2>你的性格解析</h2><div class="deep-grid">'+detailedProfiles[n].map(([title,body])=>'<article class="trait"><h3>'+esc(title)+'</h3><p>'+esc(body)+'</p></article>').join("")+'</div><div class="your-reflection"><h3>從你的答案看見你的生活</h3><p>你選擇了「'+esc(questions[1].options[answers[1]].t)+'」作為理想下午，也最期待「'+esc(questions[6].options[answers[6]].t)+'」。在生活中，你希望多一點「'+esc(questions[7].options[answers[7]].t)+'」。這些選擇反映了你現在喜歡的生活節奏和相處方式。不同的日子，你的感受也可能有所改變。</p></div></section>';
+ app.innerHTML='<section class="result screen" style="--accent:'+p.color+'"><article class="result-card"><div class="result-top"><div class="result-text"><p class="kicker">你的專屬美感</p><p class="result-tag">'+esc(p.tag)+'</p><h1>'+esc(p.name)+'</h1><p class="result-copy">'+esc(p.desc)+'</p></div><div class="result-art" aria-hidden="true"><div class="result-art-inner"><span>'+esc(["暖","悅","雅","靜"][n])+'</span></div></div></div><div class="result-details"><h2>你的生活美感關鍵詞</h2><div class="chips">'+p.keywords.map(x=>'<span class="chip">'+esc(x)+'</span>').join('')+'</div><div class="result-summary">'+[['色彩偏好',questions[0].options[answers[0]].t],['理想下午',questions[1].options[answers[1]].t],['個人穿搭',questions[2].options[answers[2]].t],['整體風格',labels[top]]].map(([k,v])=>'<div class="summary-item"><small>'+esc(k)+'</small><b>'+esc(v)+'</b></div>').join('')+'</div></div>'+deepDive+'</article><div class="result-actions"><button class="btn" id="share">分享我的結果</button><button class="btn secondary" id="restart">重新測驗</button></div><p id="status" class="share-status" aria-live="polite"></p><textarea id="shareText" class="none" readonly aria-label="可分享的測驗結果"></textarea><p class="foot">這是根據你的美感與生活選擇作出的趣味解讀。你可以自行分享結果，答案不會自動傳送給任何人。</p></section>';
+ document.getElementById("share").onclick=async()=>{
+  const status=document.getElementById("status");
+  if(navigator.share){try{await navigator.share({title:"美感日記",text:brief});status.textContent="已分享結果。";return;}catch(e){if(e.name==="AbortError")return;}}
+  try{await navigator.clipboard.writeText(brief);status.textContent="已複製結果！你可以貼到訊息中分享。";return;}catch(e){}
+  const box=document.getElementById("shareText");box.classList.remove("none");box.value=brief;box.focus();box.select();status.textContent="請複製以下文字來分享你的結果。";
+ };
+ document.getElementById("restart").onclick=()=>{answers.fill(null);current=0;landing();moveTop();};
+ moveTop();
+}
+landing();
+</script>
+</body>
+</html>
